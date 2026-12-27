@@ -37,12 +37,8 @@
 <div align="center">
 <table>
 <tr>
-<td><img src="./docs/images/record.jpg" width="210" alt="녹음 중"></td>
-<td><img src="./docs/images/library.jpg" width="210" alt="라이브러리"></td>
-</tr>
-<tr>
-<td><img src="./docs/images/dragging.jpg" width="210" alt="드래그와 드롭 미리보기"></td>
-<td><img src="./docs/images/settings.jpg" width="210" alt="설정"></td>
+<td><img src="./docs/images/record-ko.jpg" width="210" alt="Recording"></td>
+<td><img src="./docs/images/library-ko.jpg" width="210" alt="Library"></td>
 </tr>
 </table>
 </div>

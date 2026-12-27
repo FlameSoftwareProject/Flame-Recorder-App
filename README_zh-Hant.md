@@ -37,12 +37,8 @@
 <div align="center">
 <table>
 <tr>
-<td><img src="./docs/images/record.jpg" width="210" alt="錄音中"></td>
-<td><img src="./docs/images/library.jpg" width="210" alt="資料庫"></td>
-</tr>
-<tr>
-<td><img src="./docs/images/dragging.jpg" width="210" alt="拖拽與落點預覽"></td>
-<td><img src="./docs/images/settings.jpg" width="210" alt="設定"></td>
+<td><img src="./docs/images/record-zh_hant.jpg" width="210" alt="Recording"></td>
+<td><img src="./docs/images/library-zh_hant.jpg" width="210" alt="Library"></td>
 </tr>
 </table>
 </div>

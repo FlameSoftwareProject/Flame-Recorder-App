@@ -37,12 +37,8 @@
 <div align="center">
 <table>
 <tr>
-<td><img src="./docs/images/record.jpg" width="210" alt="Grabando"></td>
-<td><img src="./docs/images/library.jpg" width="210" alt="Biblioteca"></td>
-</tr>
-<tr>
-<td><img src="./docs/images/dragging.jpg" width="210" alt="Arrastre con vista previa"></td>
-<td><img src="./docs/images/settings.jpg" width="210" alt="Ajustes"></td>
+<td><img src="./docs/images/record-es.jpg" width="210" alt="Recording"></td>
+<td><img src="./docs/images/library-es.jpg" width="210" alt="Library"></td>
 </tr>
 </table>
 </div>

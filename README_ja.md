@@ -37,12 +37,8 @@
 <div align="center">
 <table>
 <tr>
-<td><img src="./docs/images/record.jpg" width="210" alt="録音中"></td>
-<td><img src="./docs/images/library.jpg" width="210" alt="ライブラリ"></td>
-</tr>
-<tr>
-<td><img src="./docs/images/dragging.jpg" width="210" alt="ドラッグとドロップ先プレビュー"></td>
-<td><img src="./docs/images/settings.jpg" width="210" alt="設定"></td>
+<td><img src="./docs/images/record-ja.jpg" width="210" alt="Recording"></td>
+<td><img src="./docs/images/library-ja.jpg" width="210" alt="Library"></td>
 </tr>
 </table>
 </div>

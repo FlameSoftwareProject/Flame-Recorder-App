@@ -37,12 +37,8 @@
 <div align="center">
 <table>
 <tr>
-<td><img src="./docs/images/record.jpg" width="210" alt="录音中"></td>
-<td><img src="./docs/images/library.jpg" width="210" alt="资料库"></td>
-</tr>
-<tr>
-<td><img src="./docs/images/dragging.jpg" width="210" alt="拖拽与落点预览"></td>
-<td><img src="./docs/images/settings.jpg" width="210" alt="设置"></td>
+<td><img src="./docs/images/record-zh_hans.jpg" width="210" alt="Recording"></td>
+<td><img src="./docs/images/library-zh_hans.jpg" width="210" alt="Library"></td>
 </tr>
 </table>
 </div>

@@ -37,12 +37,8 @@
 <div align="center">
 <table>
 <tr>
-<td><img src="./docs/images/record.jpg" width="210" alt="Recording"></td>
-<td><img src="./docs/images/library.jpg" width="210" alt="Library"></td>
-</tr>
-<tr>
-<td><img src="./docs/images/dragging.jpg" width="210" alt="Dragging with drop preview"></td>
-<td><img src="./docs/images/settings.jpg" width="210" alt="Settings"></td>
+<td><img src="./docs/images/record-en.jpg" width="210" alt="Recording"></td>
+<td><img src="./docs/images/library-en.jpg" width="210" alt="Library"></td>
 </tr>
 </table>
 </div>

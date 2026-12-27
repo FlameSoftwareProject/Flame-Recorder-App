@@ -37,12 +37,8 @@
 <div align="center">
 <table>
 <tr>
-<td><img src="./docs/images/record.jpg" width="210" alt="Запись"></td>
-<td><img src="./docs/images/library.jpg" width="210" alt="Медиатека"></td>
-</tr>
-<tr>
-<td><img src="./docs/images/dragging.jpg" width="210" alt="Перетаскивание с предпросмотром"></td>
-<td><img src="./docs/images/settings.jpg" width="210" alt="Настройки"></td>
+<td><img src="./docs/images/record-ru.jpg" width="210" alt="Recording"></td>
+<td><img src="./docs/images/library-ru.jpg" width="210" alt="Library"></td>
 </tr>
 </table>
 </div>
