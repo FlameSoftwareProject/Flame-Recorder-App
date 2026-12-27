@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">录音器</string>
+
+    <string name="nav_record">录音</string>
+    <string name="nav_library">资料库</string>
+    <string name="nav_settings">设置</string>
+
+    <string name="status_ready">准备就绪</string>
+    <string name="status_recording">录音中</string>
+    <string name="status_paused">已暂停</string>
+    <string name="status_processing">正在保存</string>
+
+    <string name="hint_ready_waveform">点击麦克风开始录音，波形将实时显示</string>
+    <string name="processing_message">正在编码并保存到 Music/FlameRecorder…</string>
+
+    <string name="action_record">开始录音</string>
+    <string name="action_pause">暂停</string>
+    <string name="action_resume">继续</string>
+    <string name="action_stop">停止并保存</string>
+    <string name="action_play">播放</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_delete">删除</string>
+    <string name="action_restore">恢复</string>
+    <string name="action_delete_permanently">永久删除</string>
+    <string name="action_empty_bin">清空回收站</string>
+    <string name="action_rename">重命名</string>
+    <string name="action_share">分享</string>
+    <string name="action_details">详情</string>
+    <string name="action_copy">复制</string>
+    <string name="action_got_it">知道了</string>
+    <string name="action_test_connection">测试连接</string>
+    <string name="action_testing">测试中…</string>
+    <string name="action_open_settings">前往设置</string>
+
+    <string name="field_input_source">输入源</string>
+    <string name="field_format">格式</string>
+    <string name="field_quality">质量</string>
+    <string name="field_name">名称</string>
+    <string name="field_api_key">API Key</string>
+    <string name="field_base_url">Base URL</string>
+    <string name="field_model">模型</string>
+
+    <string name="source_default">默认麦克风</string>
+    <string name="source_mic">麦克风</string>
+    <string name="source_voice_recognition">语音识别</string>
+    <string name="source_camcorder">摄像机</string>
+    <string name="source_unprocessed">原始输入</string>
+
+    <string name="quality_ultra_low">超低</string>
+    <string name="quality_low">低</string>
+    <string name="quality_medium">中</string>
+    <string name="quality_high">高</string>
+    <string name="quality_ultra_high">超高</string>
+
+    <string name="permission_title">需要麦克风权限</string>
+    <string name="permission_body">录音需要麦克风权限。音频只保存在本机 Music/FlameRecorder 文件夹。</string>
+    <string name="permission_button">授权麦克风</string>
+    <string name="permission_denied">麦克风权限被拒绝，无法录音。请在系统设置中允许。</string>
+    <string name="permission_notification_body">保存录音时需要通知权限，以便显示录音状态，也可稍后在系统设置中开启。</string>
+
+    <string name="error_recording_start">录音启动失败：%1$s</string>
+    <string name="error_recording_file">录音文件为空，未保存。</string>
+    <string name="error_recording_generic">录音失败：%1$s</string>
+    <string name="renamed_message">已重命名</string>
+    <string name="deleted_message">已移到回收站</string>
+    <string name="restored_message">已恢复</string>
+    <string name="permanent_deleted_message">已永久删除</string>
+
+    <string name="library_saved_tab">已保存（%1$d）</string>
+    <string name="library_bin_tab">回收站（%1$d）</string>
+    <string name="library_empty_saved_title">暂无录音</string>
+    <string name="library_empty_saved_body">在录音页按下麦克风开始录制第一段音频。</string>
+    <string name="library_empty_bin_title">回收站为空</string>
+    <string name="library_empty_bin_body">删除的录音会在这里保留 30 天，然后自动永久删除。</string>
+    <string name="recordings_count">%1$d 条录音</string>
+    <string name="bin_count">%1$d 条已删除录音</string>
+    <string name="days_remaining">还可恢复 %1$d 天</string>
+    <string name="deleted_on">删除于 %1$s</string>
+    <string name="format_chip_mp3_fallback">原为 MP3，已存 M4A</string>
+
+    <string name="dialog_delete_title">删除“%1$s”？</string>
+    <string name="dialog_delete_body">录音将移入回收站并保留 30 天，期间可恢复。</string>
+    <string name="dialog_delete_permanent_title">永久删除“%1$s”？</string>
+    <string name="dialog_delete_permanent_body">此操作不可恢复，文件将从 Music/FlameRecorder 中删除。</string>
+    <string name="dialog_empty_bin_title">清空回收站？</string>
+    <string name="dialog_empty_bin_body">其中的录音将被永久删除，此操作不可恢复。</string>
+    <string name="dialog_rename_title">重命名录音</string>
+    <string name="dialog_ai_confirm_title">发送音频进行分析？</string>
+    <string name="dialog_ai_confirm_body">音频将被发送到所选提供商（%1$s · %2$s）进行一次转写与摘要，服务商可能按其政策处理该音频。结果只保存在本机。</string>
+
+    <string name="label_duration">时长</string>
+    <string name="label_size">大小</string>
+    <string name="label_created">创建于</string>
+    <string name="label_quality">质量</string>
+    <string name="label_format">格式</string>
+    <string name="label_provider">提供商</string>
+    <string name="label_model">模型</string>
+    <string name="label_analyzed_at">分析于</string>
+    <string name="label_deleted_at">删除于</string>
+
+    <string name="ai_title">AI 分析</string>
+    <string name="ai_analyze">AI 分析</string>
+    <string name="ai_reanalyze">重新分析</string>
+    <string name="ai_analyzing">正在分析，音频只发送一次…</string>
+    <string name="ai_summary">摘要</string>
+    <string name="ai_transcript">转写</string>
+    <string name="ai_not_analyzed">尚未分析。点击下方按钮后，音频将发送到在设置中配置的提供商。</string>
+    <string name="ai_missing_key">请先在设置页填写当前提供商的 API Key。</string>
+    <string name="ai_too_large">文件过大，无法以单次内联请求发送。较长录音建议用低质量重新录制后再分析。</string>
+    <string name="ai_failed">分析失败：%1$s</string>
+    <string name="ai_copied">已复制</string>
+    <string name="ai_meta">%1$s · %2$s · %3$s</string>
+    <string name="share_title">分享录音</string>
+
+    <string name="settings_appearance">外观</string>
+    <string name="settings_theme_mode">深色模式</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+    <string name="settings_pure_black">纯黑模式 (AMOLED Black)</string>
+    <string name="settings_pure_black_hint">深色模式下使用纯黑底色</string>
+    <string name="settings_palette_seed">配色种子</string>
+    <string name="seed_dynamic">动态取色</string>
+    <string name="seed_lavender">薰衣草紫</string>
+    <string name="seed_mint">薄荷青</string>
+    <string name="seed_matcha">抹茶绿</string>
+    <string name="seed_marigold">金盏黄</string>
+    <string name="seed_rose">玫瑰粉</string>
+    <string name="seed_ocean">海洋蓝</string>
+    <string name="seed_custom">自定义</string>
+    <string name="settings_palette_style">配色风格</string>
+    <string name="style_tonal_spot">柔和</string>
+    <string name="style_fidelity">保真</string>
+    <string name="style_expressive">表达</string>
+    <string name="style_vibrant">鲜艳</string>
+    <string name="settings_custom_hex">自定义颜色（十六进制）</string>
+    <string name="settings_language">语言</string>
+    <string name="language_system">跟随系统</string>
+    <string name="language_zh_hans">简体中文</string>
+    <string name="language_en">English</string>
+    <string name="language_zh_hant">繁體中文</string>
+    <string name="language_ja">日本語</string>
+    <string name="language_ko">한국어</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_es">Español</string>
+
+    <string name="settings_recording_defaults">录音默认项</string>
+    <string name="settings_ai_title">AI 提供商（BYOK）</string>
+    <string name="settings_ai_hint">密钥只保存在本机。音频仅在主动点击分析时发送到所选端点，不经过任何中转服务。</string>
+    <string name="settings_ai_provider">提供商</string>
+    <string name="settings_custom_endpoint_hint">自定义端点需要兼容 OpenAI Chat Completions 接口，并接受 input_audio 音频输入。</string>
+    <string name="test_success">连接成功 · %1$d ms</string>
+    <string name="test_failed">连接失败：%1$s</string>
+    <string name="show_password">显示密钥</string>
+    <string name="hide_password">隐藏密钥</string>
+
+    <string name="settings_storage">存储</string>
+    <string name="storage_path_label">保存位置</string>
+    <string name="storage_path_value">Music/FlameRecorder</string>
+    <string name="storage_stats">%1$d 条录音 · %2$s · 回收站 %3$d 条</string>
+
+    <string name="settings_about">关于</string>
+
+    <string name="notification_channel_name">录音状态</string>
+    <string name="notification_title_recording">正在录音</string>
+    <string name="notification_title_paused">录音已暂停</string>
+    <string name="notification_title_processing">正在保存录音</string>
+    <string name="ai_badge">AI</string>
+    <string name="provider_google">Google Gemini</string>
+    <string name="provider_openai">OpenAI</string>
+    <string name="provider_qwen">Qwen</string>
+    <string name="provider_openrouter">OpenRouter</string>
+    <string name="provider_custom">自定义</string>
+    <string name="error_missing_api_key">缺少 API 密钥</string>
+    <string name="error_connection_failed">连接失败</string>
+    <string name="error_unparseable_output">模型输出无法解析</string>
+    <string name="error_analysis_failed">分析失败</string>
+    <string name="folder_all">全部</string>
+    <string name="folder_unfiled">未分组</string>
+    <string name="folder_create">新建文件夹</string>
+    <string name="folder_manage">管理文件夹</string>
+    <string name="folder_delete">删除文件夹</string>
+    <string name="folder_delete_title">删除文件夹“%1$s”？</string>
+    <string name="folder_delete_body">里面的录音将移回未分组，文件夹本身会被删除。</string>
+    <string name="folder_move_to">移动到文件夹</string>
+    <string name="folder_moved_message">已移动到文件夹</string>
+    <string name="folder_invalid_name">文件夹名称无效</string>
+    <string name="folder_exists">文件夹已存在</string>
+    <string name="folder_reserved">该名称为保留名称</string>
+    <string name="batch_manage">批量管理</string>
+    <string name="batch_selected_count">已选 %1$d 项</string>
+    <string name="batch_exit">完成</string>
+    <string name="library_drag_hint">长按录音可拖入文件夹</string>
+    <string name="label_folder">文件夹</string>
+    <string name="folder_deleted_message">文件夹已删除</string>
+    <string name="storage_choose_folder">选择文件夹</string>
+    <string name="storage_reset_default">恢复默认</string>
+    <string name="storage_custom_hint">仅显示所选文件夹中的录音。已保存在 Music/FlameRecorder 的录音仍留在原处。</string>
+    <string name="dialog_custom_color">自定义颜色</string>
+    <string name="btn_confirm">确认</string>
+    <string name="settings_dark_mode">色彩模式</string>
+    <string name="settings_palette">调色盘</string>
+    <string name="sort_folders">文件夹排序</string>
+    <string name="folder_renamed_message">文件夹已重命名</string>
+    <string name="ai_analysis_done_message">AI 分析完成</string>
+    <string name="ai_analysis_failed_message">AI 分析失败</string>
+    <string name="link_main_site">主站：flameproject.net</string>
+    <string name="check_updates">检查更新</string>
+    <string name="update_available">发现新版本 %1$s</string>
+    <string name="update_latest">已是最新版本</string>
+    <string name="update_none">仓库尚未发布版本</string>
+    <string name="update_failed">检查失败，请稍后重试</string>
+    <string name="github_repository">官方开源代码库</string>
+    <string name="btn_close">关闭</string>
+    <string name="link_web_app">网页端录音应用：flameproject.app/recorder</string>
+    <string name="link_short_url">短链接：flpr.dev/rec</string>
+    <string name="about_privacy_statement">本应用完全开源。录音仅保存在本机；只有当你主动使用自己的 API Key 发起分析时，音频才会发送到所选 AI 提供商。应用不会自动上传任何内容，也不收集遥测数据。</string>
+    <string name="about_datasource_statement">AI 分析为自带密钥（BYOK）模式，需自行填入 API Key；应用不提供官方托管 AI 服务。</string>
+    <string name="error_recording_failed">录音失败。请检查麦克风和存储空间后重试。</string>
+    <string name="moved_to_unfiled_message">已移出文件夹</string>
+    <string name="order_updated_message">排序已更新</string>
+</resources>

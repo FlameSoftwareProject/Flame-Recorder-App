@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Диктофон</string>
+
+    <string name="nav_record">Запись</string>
+    <string name="nav_library">Библиотека</string>
+    <string name="nav_settings">Настройки</string>
+
+    <string name="status_ready">Готово</string>
+    <string name="status_recording">Идёт запись</string>
+    <string name="status_paused">Пауза</string>
+    <string name="status_processing">Сохранение</string>
+
+    <string name="hint_ready_waveform">Нажмите микрофон, чтобы начать запись и увидеть живую волну сигнала</string>
+    <string name="processing_message">Кодирование и сохранение в Music/FlameRecorder…</string>
+
+    <string name="action_record">Начать запись</string>
+    <string name="action_pause">Пауза</string>
+    <string name="action_resume">Продолжить</string>
+    <string name="action_stop">Остановить и сохранить</string>
+    <string name="action_play">Воспроизвести</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_restore">Восстановить</string>
+    <string name="action_delete_permanently">Удалить навсегда</string>
+    <string name="action_empty_bin">Очистить корзину</string>
+    <string name="action_rename">Переименовать</string>
+    <string name="action_share">Поделиться</string>
+    <string name="action_details">Сведения</string>
+    <string name="action_copy">Копировать</string>
+    <string name="action_got_it">Понятно</string>
+    <string name="action_test_connection">Проверить подключение</string>
+    <string name="action_testing">Проверка…</string>
+    <string name="action_open_settings">Открыть настройки</string>
+
+    <string name="field_input_source">Источник ввода</string>
+    <string name="field_format">Формат</string>
+    <string name="field_quality">Качество</string>
+    <string name="field_name">Имя</string>
+    <string name="field_api_key">API-ключ</string>
+    <string name="field_base_url">Base URL</string>
+    <string name="field_model">Модель</string>
+
+    <string name="source_default">Микрофон по умолчанию</string>
+    <string name="source_mic">Микрофон</string>
+    <string name="source_voice_recognition">Распознавание голоса</string>
+    <string name="source_camcorder">Видеокамера</string>
+    <string name="source_unprocessed">Без обработки</string>
+
+    <string name="quality_ultra_low">Очень низкое</string>
+    <string name="quality_low">Низкое</string>
+    <string name="quality_medium">Среднее</string>
+    <string name="quality_high">Высокое</string>
+    <string name="quality_ultra_high">Очень высокое</string>
+
+    <string name="permission_title">Нужно разрешение на микрофон</string>
+    <string name="permission_body">Для записи нужно разрешение на микрофон. Аудио остаётся на этом устройстве в папке Music/FlameRecorder.</string>
+    <string name="permission_button">Разрешить микрофон</string>
+    <string name="permission_denied">Разрешение на микрофон отклонено, поэтому запись нельзя начать. Разрешите его в системных настройках.</string>
+    <string name="permission_notification_body">Разрешение на уведомления показывает статус записи во время сохранения. Позже его можно изменить в системных настройках.</string>
+
+    <string name="error_recording_start">Не удалось начать запись: %1$s</string>
+    <string name="error_recording_file">Файл записи пуст, поэтому ничего не сохранено.</string>
+    <string name="error_recording_generic">Ошибка записи: %1$s</string>
+    <string name="renamed_message">Переименовано</string>
+    <string name="deleted_message">Перемещено в корзину</string>
+    <string name="restored_message">Восстановлено</string>
+    <string name="permanent_deleted_message">Удалено навсегда</string>
+
+    <string name="library_saved_tab">Сохранённые (%1$d)</string>
+    <string name="library_bin_tab">Корзина (%1$d)</string>
+    <string name="library_empty_saved_title">Записей пока нет</string>
+    <string name="library_empty_saved_body">Нажмите микрофон на вкладке записи, чтобы сделать первую запись.</string>
+    <string name="library_empty_bin_title">Корзина пуста</string>
+    <string name="library_empty_bin_body">Удалённые записи хранятся здесь 30 дней, а затем окончательно удаляются.</string>
+    <string name="recordings_count">Записей: %1$d</string>
+    <string name="bin_count">Удалённых записей: %1$d</string>
+    <string name="days_remaining">Осталось дней на восстановление: %1$d</string>
+    <string name="deleted_on">Удалено %1$s</string>
+    <string name="format_chip_mp3_fallback">Запрошен MP3, сохранён M4A</string>
+
+    <string name="dialog_delete_title">Удалить «%1$s»?</string>
+    <string name="dialog_delete_body">Запись перемещается в корзину на 30 дней, и в течение этого времени её можно восстановить.</string>
+    <string name="dialog_delete_permanent_title">Удалить «%1$s» навсегда?</string>
+    <string name="dialog_delete_permanent_body">Это действие нельзя отменить. Файл будет удалён из папки Music/FlameRecorder.</string>
+    <string name="dialog_empty_bin_title">Очистить корзину?</string>
+    <string name="dialog_empty_bin_body">Все записи внутри будут удалены навсегда. Это действие нельзя отменить.</string>
+    <string name="dialog_rename_title">Переименовать запись</string>
+    <string name="dialog_ai_confirm_title">Отправить аудио на анализ?</string>
+    <string name="dialog_ai_confirm_body">Аудио один раз отправляется выбранному провайдеру (%1$s · %2$s) для расшифровки и краткого содержания. Провайдер может обрабатывать аудио по своей политике. Результаты хранятся только на этом устройстве.</string>
+
+    <string name="label_duration">Длительность</string>
+    <string name="label_size">Размер</string>
+    <string name="label_created">Создано</string>
+    <string name="label_quality">Качество</string>
+    <string name="label_format">Формат</string>
+    <string name="label_provider">Провайдер</string>
+    <string name="label_model">Модель</string>
+    <string name="label_analyzed_at">Проанализировано</string>
+    <string name="label_deleted_at">Удалено</string>
+
+    <string name="ai_title">AI-анализ</string>
+    <string name="ai_analyze">AI-анализ</string>
+    <string name="ai_reanalyze">Проанализировать снова</string>
+    <string name="ai_analyzing">Анализ… Аудио отправляется только один раз</string>
+    <string name="ai_summary">Краткое содержание</string>
+    <string name="ai_transcript">Расшифровка</string>
+    <string name="ai_not_analyzed">Ещё не проанализировано. Нажмите кнопку ниже, чтобы отправить аудио провайдеру из настроек.</string>
+    <string name="ai_missing_key">Сначала добавьте API-ключ текущего провайдера на вкладке настроек.</string>
+    <string name="ai_too_large">Файл слишком велик для одного встроенного запроса. Длинные записи лучше перезаписать в более низком качестве перед анализом.</string>
+    <string name="ai_failed">Ошибка анализа: %1$s</string>
+    <string name="ai_copied">Скопировано</string>
+    <string name="ai_meta">%1$s · %2$s · %3$s</string>
+    <string name="share_title">Поделиться записью</string>
+
+    <string name="settings_appearance">Оформление</string>
+    <string name="settings_theme_mode">Тёмная тема</string>
+    <string name="theme_system">Авто</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="settings_pure_black">Чистый черный (AMOLED)</string>
+    <string name="settings_pure_black_hint">Использовать чисто чёрные поверхности в тёмной теме</string>
+    <string name="settings_palette_seed">Начальный цвет палитры</string>
+    <string name="seed_dynamic">Динамический цвет</string>
+    <string name="seed_lavender">Лаванда</string>
+    <string name="seed_mint">Мята</string>
+    <string name="seed_matcha">Матча</string>
+    <string name="seed_marigold">Бархатцы</string>
+    <string name="seed_rose">Роза</string>
+    <string name="seed_ocean">Океан</string>
+    <string name="seed_custom">Сользовательский</string>
+    <string name="settings_palette_style">Стиль палитры</string>
+    <string name="style_tonal_spot">Мягкий</string>
+    <string name="style_fidelity">Точный</string>
+    <string name="style_expressive">Экспрессивный</string>
+    <string name="style_vibrant">Яркий</string>
+    <string name="settings_custom_hex">Свой цвет (шестнадцатеричный формат)</string>
+    <string name="settings_language">Язык</string>
+    <string name="language_system">Как в системе</string>
+    <string name="language_zh_hans">简体中文</string>
+    <string name="language_en">English</string>
+    <string name="language_zh_hant">繁體中文</string>
+    <string name="language_ja">日本語</string>
+    <string name="language_ko">한국어</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_es">Español</string>
+
+    <string name="settings_recording_defaults">Параметры записи по умолчанию</string>
+    <string name="settings_ai_title">AI-провайдер (BYOK)</string>
+    <string name="settings_ai_hint">Ключи хранятся только на этом устройстве. Аудио отправляется выбранному endpoint только при запросе анализа, без промежуточных сервисов.</string>
+    <string name="settings_ai_provider">Провайдер</string>
+    <string name="settings_custom_endpoint_hint">Для пользовательского endpoint нужен совместимый с OpenAI интерфейс Chat Completions с поддержкой input_audio.</string>
+    <string name="test_success">Подключено · %1$d мс</string>
+    <string name="test_failed">Ошибка подключения: %1$s</string>
+    <string name="show_password">Показать ключ</string>
+    <string name="hide_password">Скрыть ключ</string>
+
+    <string name="settings_storage">Хранилище</string>
+    <string name="storage_path_label">Место сохранения</string>
+    <string name="storage_path_value">Music/FlameRecorder</string>
+    <string name="storage_stats">Записей: %1$d · %2$s · в корзине: %3$d</string>
+
+    <string name="settings_about">О приложении</string>
+
+    <string name="notification_channel_name">Статус записи</string>
+    <string name="notification_title_recording">Идёт запись</string>
+    <string name="notification_title_paused">Запись на паузе</string>
+    <string name="notification_title_processing">Сохранение записи</string>
+    <string name="ai_badge">AI</string>
+    <string name="provider_google">Google Gemini</string>
+    <string name="provider_openai">OpenAI</string>
+    <string name="provider_qwen">Qwen</string>
+    <string name="provider_openrouter">OpenRouter</string>
+    <string name="provider_custom">Свой</string>
+    <string name="error_missing_api_key">Отсутствует API-ключ</string>
+    <string name="error_connection_failed">Ошибка подключения</string>
+    <string name="error_unparseable_output">Не удалось разобрать вывод модели</string>
+    <string name="error_analysis_failed">Ошибка анализа</string>
+    <string name="folder_all">Все</string>
+    <string name="folder_unfiled">Без папки</string>
+    <string name="folder_create">Новая папка</string>
+    <string name="folder_manage">Управление папками</string>
+    <string name="folder_delete">Удалить папку</string>
+    <string name="folder_delete_title">Удалить папку «%1$s»?</string>
+    <string name="folder_delete_body">Записи внутри переместятся в «Без папки», а сама папка будет удалена.</string>
+    <string name="folder_move_to">Переместить в папку</string>
+    <string name="folder_moved_message">Перемещено в папку</string>
+    <string name="folder_invalid_name">Недопустимое имя папки</string>
+    <string name="folder_exists">Папка уже существует</string>
+    <string name="folder_reserved">Это имя зарезервировано</string>
+    <string name="batch_manage">Пакетное управление</string>
+    <string name="batch_selected_count">Выбрано: %1$d</string>
+    <string name="batch_exit">Готово</string>
+    <string name="library_drag_hint">Удерживайте запись, чтобы перетащить её в папку</string>
+    <string name="label_folder">Папка</string>
+    <string name="folder_deleted_message">Папка удалена</string>
+    <string name="storage_choose_folder">Выбрать папку</string>
+    <string name="storage_reset_default">Вернуть значение по умолчанию</string>
+    <string name="storage_custom_hint">Показаны только записи в выбранной папке. Записи, уже сохранённые в Music/FlameRecorder, остаются на месте.</string>
+    <string name="dialog_custom_color">Свой цвет</string>
+    <string name="btn_confirm">Подтвердить</string>
+    <string name="settings_dark_mode">Цветовая схема</string>
+    <string name="settings_palette">Палитра</string>
+    <string name="sort_folders">Сортировать папки</string>
+    <string name="folder_renamed_message">Папка переименована</string>
+    <string name="ai_analysis_done_message">Анализ ИИ завершён</string>
+    <string name="ai_analysis_failed_message">Анализ ИИ не удался</string>
+    <string name="link_main_site">Основной сайт: flameproject.net</string>
+    <string name="check_updates">Проверить обновления</string>
+    <string name="update_available">Доступна новая версия %1$s</string>
+    <string name="update_latest">У вас последняя версия</string>
+    <string name="update_none">Релизы ещё не опубликованы</string>
+    <string name="update_failed">Не удалось проверить. Повторите позже</string>
+    <string name="github_repository">Исходный код на GitHub</string>
+    <string name="btn_close">Закрыть</string>
+    <string name="link_web_app">Веб-версия рекордера: flameproject.app/recorder</string>
+    <string name="link_short_url">Короткая ссылка: flpr.dev/rec</string>
+    <string name="about_privacy_statement">Это приложение полностью открыто. Записи хранятся только на устройстве, а аудио отправляется ИИ-провайдеру только по вашему явному запросу с собственным API-ключом. Автоматическая загрузка и сбор телеметрии отсутствуют.</string>
+    <string name="about_datasource_statement">Анализ ИИ работает по модели BYOK: нужен собственный API-ключ. Официальный размещённый сервис ИИ не включён.</string>
+    <string name="error_recording_failed">Ошибка записи. Проверьте микрофон и свободное место, затем повторите попытку.</string>
+    <string name="moved_to_unfiled_message">Перемещено из папки</string>
+    <string name="order_updated_message">Порядок обновлён</string>
+</resources>

@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Grabadora</string>
+
+    <string name="nav_record">Grabar</string>
+    <string name="nav_library">Biblioteca</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <string name="status_ready">Listo</string>
+    <string name="status_recording">Grabando</string>
+    <string name="status_paused">En pausa</string>
+    <string name="status_processing">Guardando</string>
+
+    <string name="hint_ready_waveform">Toca el micrófono para empezar a grabar y ver la forma de onda en vivo</string>
+    <string name="processing_message">Codificando y guardando en Music/FlameRecorder…</string>
+
+    <string name="action_record">Iniciar grabación</string>
+    <string name="action_pause">Pausar</string>
+    <string name="action_resume">Reanudar</string>
+    <string name="action_stop">Detener y guardar</string>
+    <string name="action_play">Reproducir</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_restore">Restaurar</string>
+    <string name="action_delete_permanently">Eliminar permanentemente</string>
+    <string name="action_empty_bin">Vaciar la papelera</string>
+    <string name="action_rename">Renombrar</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_details">Detalles</string>
+    <string name="action_copy">Copiar</string>
+    <string name="action_got_it">Entendido</string>
+    <string name="action_test_connection">Probar conexión</string>
+    <string name="action_testing">Probando…</string>
+    <string name="action_open_settings">Abrir ajustes</string>
+
+    <string name="field_input_source">Fuente de entrada</string>
+    <string name="field_format">Formato</string>
+    <string name="field_quality">Calidad</string>
+    <string name="field_name">Nombre</string>
+    <string name="field_api_key">Clave de API</string>
+    <string name="field_base_url">Base URL</string>
+    <string name="field_model">Modelo</string>
+
+    <string name="source_default">Micrófono predeterminado</string>
+    <string name="source_mic">Micrófono</string>
+    <string name="source_voice_recognition">Reconocimiento de voz</string>
+    <string name="source_camcorder">Videocámara</string>
+    <string name="source_unprocessed">Sin procesar</string>
+
+    <string name="quality_ultra_low">Ultrabaja</string>
+    <string name="quality_low">Baja</string>
+    <string name="quality_medium">Media</string>
+    <string name="quality_high">Alta</string>
+    <string name="quality_ultra_high">Ultraalta</string>
+
+    <string name="permission_title">Se necesita permiso de micrófono</string>
+    <string name="permission_body">La grabación necesita permiso de micrófono. El audio permanece en este dispositivo en la carpeta Music/FlameRecorder.</string>
+    <string name="permission_button">Conceder acceso al micrófono</string>
+    <string name="permission_denied">El permiso de micrófono fue denegado, así que la grabación no puede comenzar. Permítelo en los ajustes del sistema.</string>
+    <string name="permission_notification_body">El permiso de notificaciones mantiene visible el estado de grabación mientras se guarda. Puedes cambiarlo luego en los ajustes del sistema.</string>
+
+    <string name="error_recording_start">No se pudo iniciar la grabación: %1$s</string>
+    <string name="error_recording_file">El archivo de grabación está vacío, así que no se guardó nada.</string>
+    <string name="error_recording_generic">La grabación falló: %1$s</string>
+    <string name="renamed_message">Renombrado</string>
+    <string name="deleted_message">Movido a la papelera</string>
+    <string name="restored_message">Restaurado</string>
+    <string name="permanent_deleted_message">Eliminado permanentemente</string>
+
+    <string name="library_saved_tab">Guardadas (%1$d)</string>
+    <string name="library_bin_tab">Papelera (%1$d)</string>
+    <string name="library_empty_saved_title">Aún no hay grabaciones</string>
+    <string name="library_empty_saved_body">Pulsa el micrófono en la pestaña Grabar para capturar la primera toma.</string>
+    <string name="library_empty_bin_title">La papelera está vacía</string>
+    <string name="library_empty_bin_body">Las grabaciones eliminadas permanecen aquí durante 30 días y luego se borran para siempre.</string>
+    <string name="recordings_count">%1$d grabaciones</string>
+    <string name="bin_count">%1$d grabaciones eliminadas</string>
+    <string name="days_remaining">Quedan %1$d días para restaurar</string>
+    <string name="deleted_on">Eliminado el %1$s</string>
+    <string name="format_chip_mp3_fallback">MP3 solicitado, guardado M4A</string>
+
+    <string name="dialog_delete_title">¿Eliminar «%1$s»?</string>
+    <string name="dialog_delete_body">La grabación se mueve a la papelera durante 30 días y puede restaurarse en ese periodo.</string>
+    <string name="dialog_delete_permanent_title">¿Eliminar «%1$s» permanentemente?</string>
+    <string name="dialog_delete_permanent_body">Esta acción no se puede deshacer. El archivo se elimina de Music/FlameRecorder.</string>
+    <string name="dialog_empty_bin_title">¿Vaciar la papelera?</string>
+    <string name="dialog_empty_bin_body">Cada grabación dentro se elimina permanentemente. Esta acción no se puede deshacer.</string>
+    <string name="dialog_rename_title">Renombrar grabación</string>
+    <string name="dialog_ai_confirm_title">¿Enviar el audio para su análisis?</string>
+    <string name="dialog_ai_confirm_body">El audio se envía una vez al proveedor seleccionado (%1$s · %2$s) para su transcripción y un resumen. El proveedor puede procesar el audio según su propia política. Los resultados permanecen en este dispositivo.</string>
+
+    <string name="label_duration">Duración</string>
+    <string name="label_size">Tamaño</string>
+    <string name="label_created">Creado</string>
+    <string name="label_quality">Calidad</string>
+    <string name="label_format">Formato</string>
+    <string name="label_provider">Proveedor</string>
+    <string name="label_model">Modelo</string>
+    <string name="label_analyzed_at">Analizado</string>
+    <string name="label_deleted_at">Eliminado</string>
+
+    <string name="ai_title">Análisis con IA</string>
+    <string name="ai_analyze">Análisis con IA</string>
+    <string name="ai_reanalyze">Analizar de nuevo</string>
+    <string name="ai_analyzing">Analizando. El audio se envía solo una vez…</string>
+    <string name="ai_summary">Resumen</string>
+    <string name="ai_transcript">Transcripción</string>
+    <string name="ai_not_analyzed">Aún no analizado. Pulsa el botón inferior para enviar el audio al proveedor configurado en los ajustes.</string>
+    <string name="ai_missing_key">Añade primero la clave de API del proveedor actual en la pestaña Ajustes.</string>
+    <string name="ai_too_large">El archivo es demasiado grande para una sola solicitud integrada. Vuelve a grabar las tomas largas con una calidad menor antes de analizarlas.</string>
+    <string name="ai_failed">El análisis falló: %1$s</string>
+    <string name="ai_copied">Copiado</string>
+    <string name="ai_meta">%1$s · %2$s · %3$s</string>
+    <string name="share_title">Compartir grabación</string>
+
+    <string name="settings_appearance">Apariencia</string>
+    <string name="settings_theme_mode">Tema oscuro</string>
+    <string name="theme_system">Auto</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="settings_pure_black">Negro puro (AMOLED)</string>
+    <string name="settings_pure_black_hint">Usar superficies negro puro en el tema oscuro</string>
+    <string name="settings_palette_seed">Semilla de paleta</string>
+    <string name="seed_dynamic">Color dinámico</string>
+    <string name="seed_lavender">Lavanda</string>
+    <string name="seed_mint">Menta</string>
+    <string name="seed_matcha">Matcha</string>
+    <string name="seed_marigold">Caléndula</string>
+    <string name="seed_rose">Rosa</string>
+    <string name="seed_ocean">Océano</string>
+    <string name="seed_custom">Personalizado</string>
+    <string name="settings_palette_style">Estilo de paleta</string>
+    <string name="style_tonal_spot">Suave</string>
+    <string name="style_fidelity">Fiel</string>
+    <string name="style_expressive">Expresivo</string>
+    <string name="style_vibrant">Vívido</string>
+    <string name="settings_custom_hex">Color personalizado (hexadecimal)</string>
+    <string name="settings_language">Idioma</string>
+    <string name="language_system">Seguir el sistema</string>
+    <string name="language_zh_hans">简体中文</string>
+    <string name="language_en">English</string>
+    <string name="language_zh_hant">繁體中文</string>
+    <string name="language_ja">日本語</string>
+    <string name="language_ko">한국어</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_es">Español</string>
+
+    <string name="settings_recording_defaults">Valores de grabación</string>
+    <string name="settings_ai_title">Proveedor de IA (BYOK)</string>
+    <string name="settings_ai_hint">Las claves permanecen en este dispositivo. El audio se envía al endpoint seleccionado solo cuando se solicita el análisis, sin ningún servicio intermedio.</string>
+    <string name="settings_ai_provider">Proveedor</string>
+    <string name="settings_custom_endpoint_hint">Un endpoint personalizado necesita una interfaz Chat Completions compatible con OpenAI que acepte input_audio.</string>
+    <string name="test_success">Conectado · %1$d ms</string>
+    <string name="test_failed">La conexión falló: %1$s</string>
+    <string name="show_password">Mostrar clave</string>
+    <string name="hide_password">Ocultar clave</string>
+
+    <string name="settings_storage">Almacenamiento</string>
+    <string name="storage_path_label">Ubicación de guardado</string>
+    <string name="storage_path_value">Music/FlameRecorder</string>
+    <string name="storage_stats">%1$d grabaciones · %2$s · %3$d en la papelera</string>
+
+    <string name="settings_about">Acerca de</string>
+
+    <string name="notification_channel_name">Estado de grabación</string>
+    <string name="notification_title_recording">Grabación en curso</string>
+    <string name="notification_title_paused">Grabación en pausa</string>
+    <string name="notification_title_processing">Guardando grabación</string>
+    <string name="ai_badge">AI</string>
+    <string name="provider_google">Google Gemini</string>
+    <string name="provider_openai">OpenAI</string>
+    <string name="provider_qwen">Qwen</string>
+    <string name="provider_openrouter">OpenRouter</string>
+    <string name="provider_custom">Personalizado</string>
+    <string name="error_missing_api_key">Falta la clave de API</string>
+    <string name="error_connection_failed">La conexión falló</string>
+    <string name="error_unparseable_output">No se pudo interpretar la salida del modelo</string>
+    <string name="error_analysis_failed">El análisis falló</string>
+    <string name="folder_all">Todo</string>
+    <string name="folder_unfiled">Sin carpeta</string>
+    <string name="folder_create">Carpeta nueva</string>
+    <string name="folder_manage">Gestionar carpetas</string>
+    <string name="folder_delete">Eliminar carpeta</string>
+    <string name="folder_delete_title">¿Eliminar la carpeta «%1$s»?</string>
+    <string name="folder_delete_body">Las grabaciones del interior volverán a Sin carpeta y la carpeta se eliminará.</string>
+    <string name="folder_move_to">Mover a carpeta</string>
+    <string name="folder_moved_message">Movido a la carpeta</string>
+    <string name="folder_invalid_name">Nombre de carpeta no válido</string>
+    <string name="folder_exists">La carpeta ya existe</string>
+    <string name="folder_reserved">Este nombre está reservado</string>
+    <string name="batch_manage">Gestión por lotes</string>
+    <string name="batch_selected_count">%1$d seleccionados</string>
+    <string name="batch_exit">Listo</string>
+    <string name="library_drag_hint">Mantén pulsada una grabación para arrastrarla a una carpeta</string>
+    <string name="label_folder">Carpeta</string>
+    <string name="folder_deleted_message">Carpeta eliminada</string>
+    <string name="storage_choose_folder">Elegir carpeta</string>
+    <string name="storage_reset_default">Restaurar predeterminado</string>
+    <string name="storage_custom_hint">Solo se muestran las grabaciones de la carpeta seleccionada. Las grabaciones ya guardadas en Music/FlameRecorder permanecen allí.</string>
+    <string name="dialog_custom_color">Color personalizado</string>
+    <string name="btn_confirm">Confirmar</string>
+    <string name="settings_dark_mode">Esquema de color</string>
+    <string name="settings_palette">Paleta</string>
+    <string name="sort_folders">Ordenar carpetas</string>
+    <string name="folder_renamed_message">Carpeta renombrada</string>
+    <string name="ai_analysis_done_message">Análisis con IA terminado</string>
+    <string name="ai_analysis_failed_message">El análisis con IA falló</string>
+    <string name="link_main_site">Sitio principal: flameproject.net</string>
+    <string name="check_updates">Buscar actualizaciones</string>
+    <string name="update_available">Nueva versión %1$s disponible</string>
+    <string name="update_latest">Ya tienes la última versión</string>
+    <string name="update_none">Aún no hay versiones publicadas</string>
+    <string name="update_failed">No se pudo comprobar. Inténtalo más tarde</string>
+    <string name="github_repository">Repositorio en GitHub</string>
+    <string name="btn_close">Cerrar</string>
+    <string name="link_web_app">Grabadora web: flameproject.app/recorder</string>
+    <string name="link_short_url">Enlace corto: flpr.dev/rec</string>
+    <string name="about_privacy_statement">Esta aplicación es totalmente de código abierto. Las grabaciones se almacenan solo en este dispositivo y el audio se envía a un proveedor de IA únicamente cuando lo solicitas explícitamente con tu propia clave de API. No hay subidas automáticas ni recopilación de telemetría.</string>
+    <string name="about_datasource_statement">El análisis con IA funciona con tu propia clave (BYOK). No se incluye ningún servicio de IA alojado oficial.</string>
+    <string name="error_recording_failed">La grabación falló. Comprueba el micrófono y el espacio de almacenamiento, e inténtalo de nuevo.</string>
+    <string name="moved_to_unfiled_message">Movido fuera de la carpeta</string>
+    <string name="order_updated_message">Orden actualizado</string>
+</resources>

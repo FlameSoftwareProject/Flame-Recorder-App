@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">レコーダー</string>
+
+    <string name="nav_record">録音</string>
+    <string name="nav_library">ライブラリ</string>
+    <string name="nav_settings">設定</string>
+
+    <string name="status_ready">準備完了</string>
+    <string name="status_recording">録音中</string>
+    <string name="status_paused">一時停止中</string>
+    <string name="status_processing">保存中</string>
+
+    <string name="hint_ready_waveform">マイクをタップして録音を開始すると、リアルタイム波形が表示されます</string>
+    <string name="processing_message">エンコードして Music/FlameRecorder に保存しています…</string>
+
+    <string name="action_record">録音を開始</string>
+    <string name="action_pause">一時停止</string>
+    <string name="action_resume">再開</string>
+    <string name="action_stop">停止して保存</string>
+    <string name="action_play">再生</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_delete">削除</string>
+    <string name="action_restore">復元</string>
+    <string name="action_delete_permanently">完全に削除</string>
+    <string name="action_empty_bin">ゴミ箱を空にする</string>
+    <string name="action_rename">名前を変更</string>
+    <string name="action_share">共有</string>
+    <string name="action_details">詳細</string>
+    <string name="action_copy">コピー</string>
+    <string name="action_got_it">了解</string>
+    <string name="action_test_connection">接続テスト</string>
+    <string name="action_testing">テスト中…</string>
+    <string name="action_open_settings">設定を開く</string>
+
+    <string name="field_input_source">入力ソース</string>
+    <string name="field_format">形式</string>
+    <string name="field_quality">品質</string>
+    <string name="field_name">名前</string>
+    <string name="field_api_key">API キー</string>
+    <string name="field_base_url">Base URL</string>
+    <string name="field_model">モデル</string>
+
+    <string name="source_default">既定のマイク</string>
+    <string name="source_mic">マイク</string>
+    <string name="source_voice_recognition">音声認識</string>
+    <string name="source_camcorder">ビデオカメラ</string>
+    <string name="source_unprocessed">無処理</string>
+
+    <string name="quality_ultra_low">超低</string>
+    <string name="quality_low">低</string>
+    <string name="quality_medium">中</string>
+    <string name="quality_high">高</string>
+    <string name="quality_ultra_high">超高</string>
+
+    <string name="permission_title">マイクの許可が必要です</string>
+    <string name="permission_body">録音にはマイクの許可が必要です。音声はこの端末の Music/FlameRecorder フォルダにのみ保存されます。</string>
+    <string name="permission_button">マイクへのアクセスを許可</string>
+    <string name="permission_denied">マイクの許可が拒否されたため、録音を開始できません。システム設定で許可してください。</string>
+    <string name="permission_notification_body">保存中も録音状態を表示するために通知の許可が必要です。許可は後でシステム設定で変更できます。</string>
+
+    <string name="error_recording_start">録音を開始できませんでした：%1$s</string>
+    <string name="error_recording_file">録音ファイルが空のため、何も保存されませんでした。</string>
+    <string name="error_recording_generic">録音に失敗しました：%1$s</string>
+    <string name="renamed_message">名前を変更しました</string>
+    <string name="deleted_message">ゴミ箱に移動しました</string>
+    <string name="restored_message">復元しました</string>
+    <string name="permanent_deleted_message">完全に削除しました</string>
+
+    <string name="library_saved_tab">保存済み（%1$d）</string>
+    <string name="library_bin_tab">ゴミ箱（%1$d）</string>
+    <string name="library_empty_saved_title">録音はまだありません</string>
+    <string name="library_empty_saved_body">録音タブでマイクを押して、最初の録音をキャプチャしてください。</string>
+    <string name="library_empty_bin_title">ゴミ箱は空です</string>
+    <string name="library_empty_bin_body">削除した録音は 30 日間ここに残り、その後完全に削除されます。</string>
+    <string name="recordings_count">%1$d 件の録音</string>
+    <string name="bin_count">%1$d 件の削除済み録音</string>
+    <string name="days_remaining">復元期限まであと %1$d 日</string>
+    <string name="deleted_on">削除日：%1$s</string>
+    <string name="format_chip_mp3_fallback">MP3 指定、M4A で保存</string>
+
+    <string name="dialog_delete_title">「%1$s」を削除しますか？</string>
+    <string name="dialog_delete_body">録音はゴミ箱に移動され、30 日間保持されます。その間は復元できます。</string>
+    <string name="dialog_delete_permanent_title">「%1$s」を完全に削除しますか？</string>
+    <string name="dialog_delete_permanent_body">この操作は元に戻せません。ファイルは Music/FlameRecorder から削除されます。</string>
+    <string name="dialog_empty_bin_title">ゴミ箱を空にしますか？</string>
+    <string name="dialog_empty_bin_body">中の録音はすべて完全に削除されます。この操作は元に戻せません。</string>
+    <string name="dialog_rename_title">録音の名前を変更</string>
+    <string name="dialog_ai_confirm_title">分析のために音声を送信しますか？</string>
+    <string name="dialog_ai_confirm_body">音声は、文字起こしと要約のために選択したプロバイダー（%1$s · %2$s）へ一度だけ送信されます。プロバイダーは独自ポリシーに従って音声を処理する場合があります。結果はこの端末にのみ保存されます。</string>
+
+    <string name="label_duration">長さ</string>
+    <string name="label_size">サイズ</string>
+    <string name="label_created">作成日時</string>
+    <string name="label_quality">品質</string>
+    <string name="label_format">形式</string>
+    <string name="label_provider">プロバイダー</string>
+    <string name="label_model">モデル</string>
+    <string name="label_analyzed_at">分析日時</string>
+    <string name="label_deleted_at">削除日時</string>
+
+    <string name="ai_title">AI 分析</string>
+    <string name="ai_analyze">AI 分析</string>
+    <string name="ai_reanalyze">再分析</string>
+    <string name="ai_analyzing">分析中です。音声は一度だけ送信されます…</string>
+    <string name="ai_summary">要約</string>
+    <string name="ai_transcript">文字起こし</string>
+    <string name="ai_not_analyzed">まだ分析されていません。下のボタンを押すと、設定で構成したプロバイダーに音声が送信されます。</string>
+    <string name="ai_missing_key">先に設定タブで現在のプロバイダーの API キーを追加してください。</string>
+    <string name="ai_too_large">ファイルが大きすぎて、1 回のインラインリクエストでは送信できません。長い録音は品質を下げて再録音してから分析してください。</string>
+    <string name="ai_failed">分析に失敗しました：%1$s</string>
+    <string name="ai_copied">コピーしました</string>
+    <string name="ai_meta">%1$s · %2$s · %3$s</string>
+    <string name="share_title">録音を共有</string>
+
+    <string name="settings_appearance">外観</string>
+    <string name="settings_theme_mode">ダークテーマ</string>
+    <string name="theme_system">自動</string>
+    <string name="theme_light">ライト</string>
+    <string name="theme_dark">ダーク</string>
+    <string name="settings_pure_black">純黒モード (AMOLED Black)</string>
+    <string name="settings_pure_black_hint">ダークテーマで純黒のサーフェスを使用</string>
+    <string name="settings_palette_seed">パレットの基調色</string>
+    <string name="seed_dynamic">ダイナミックカラー</string>
+    <string name="seed_lavender">ラベンダー</string>
+    <string name="seed_mint">ミント</string>
+    <string name="seed_matcha">抹茶</string>
+    <string name="seed_marigold">マリーゴールド</string>
+    <string name="seed_rose">ローズ</string>
+    <string name="seed_ocean">オーシャン</string>
+    <string name="seed_custom">カスタム</string>
+    <string name="settings_palette_style">パレットスタイル</string>
+    <string name="style_tonal_spot">ソフト</string>
+    <string name="style_fidelity">保真</string>
+    <string name="style_expressive">エクスプレッシブ</string>
+    <string name="style_vibrant">ビビッド</string>
+    <string name="settings_custom_hex">カスタムカラー（16 進数）</string>
+    <string name="settings_language">言語</string>
+    <string name="language_system">システムに従う</string>
+    <string name="language_zh_hans">简体中文</string>
+    <string name="language_en">English</string>
+    <string name="language_zh_hant">繁體中文</string>
+    <string name="language_ja">日本語</string>
+    <string name="language_ko">한국어</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_es">Español</string>
+
+    <string name="settings_recording_defaults">録音の既定値</string>
+    <string name="settings_ai_title">AI プロバイダー（BYOK）</string>
+    <string name="settings_ai_hint">キーはこの端末にのみ保存されます。音声は分析を要求したときに選択したエンドポイントへ送信され、途中に中継サービスは介在しません。</string>
+    <string name="settings_ai_provider">プロバイダー</string>
+    <string name="settings_custom_endpoint_hint">カスタムエンドポイントには、input_audio に対応した OpenAI 互換の Chat Completions インターフェースが必要です。</string>
+    <string name="test_success">接続成功 · %1$d ms</string>
+    <string name="test_failed">接続に失敗しました：%1$s</string>
+    <string name="show_password">キーを表示</string>
+    <string name="hide_password">キーを隠す</string>
+
+    <string name="settings_storage">ストレージ</string>
+    <string name="storage_path_label">保存先</string>
+    <string name="storage_path_value">Music/FlameRecorder</string>
+    <string name="storage_stats">%1$d 件の録音 · %2$s · ゴミ箱 %3$d 件</string>
+
+    <string name="settings_about">アプリについて</string>
+
+    <string name="notification_channel_name">録音状態</string>
+    <string name="notification_title_recording">録音中</string>
+    <string name="notification_title_paused">録音は一時停止中です</string>
+    <string name="notification_title_processing">録音を保存中</string>
+    <string name="ai_badge">AI</string>
+    <string name="provider_google">Google Gemini</string>
+    <string name="provider_openai">OpenAI</string>
+    <string name="provider_qwen">Qwen</string>
+    <string name="provider_openrouter">OpenRouter</string>
+    <string name="provider_custom">カスタム</string>
+    <string name="error_missing_api_key">API キーがありません</string>
+    <string name="error_connection_failed">接続に失敗しました</string>
+    <string name="error_unparseable_output">モデルの出力を解析できませんでした</string>
+    <string name="error_analysis_failed">分析に失敗しました</string>
+    <string name="folder_all">すべて</string>
+    <string name="folder_unfiled">未分類</string>
+    <string name="folder_create">新しいフォルダ</string>
+    <string name="folder_manage">フォルダを管理</string>
+    <string name="folder_delete">フォルダを削除</string>
+    <string name="folder_delete_title">フォルダ「%1$s」を削除しますか？</string>
+    <string name="folder_delete_body">中の録音はすべて未分類に戻り、フォルダ自体は削除されます。</string>
+    <string name="folder_move_to">フォルダへ移動</string>
+    <string name="folder_moved_message">フォルダへ移動しました</string>
+    <string name="folder_invalid_name">フォルダ名が無効です</string>
+    <string name="folder_exists">フォルダは既に存在します</string>
+    <string name="folder_reserved">この名前は予約されています</string>
+    <string name="batch_manage">一括管理</string>
+    <string name="batch_selected_count">%1$d 件選択中</string>
+    <string name="batch_exit">完了</string>
+    <string name="library_drag_hint">録音を長押しするとフォルダへドラッグできます</string>
+    <string name="label_folder">フォルダ</string>
+    <string name="folder_deleted_message">フォルダを削除しました</string>
+    <string name="storage_choose_folder">フォルダを選択</string>
+    <string name="storage_reset_default">デフォルトに戻す</string>
+    <string name="storage_custom_hint">選択したフォルダ内の録音のみ表示されます。Music/FlameRecorder に保存済みの録音はそのまま残ります。</string>
+    <string name="dialog_custom_color">カスタムカラー</string>
+    <string name="btn_confirm">確認</string>
+    <string name="settings_dark_mode">カラーモード</string>
+    <string name="settings_palette">パレット</string>
+    <string name="sort_folders">フォルダを並べ替え</string>
+    <string name="folder_renamed_message">フォルダ名を変更しました</string>
+    <string name="ai_analysis_done_message">AI分析が完了しました</string>
+    <string name="ai_analysis_failed_message">AI分析に失敗しました</string>
+    <string name="link_main_site">メインサイト: flameproject.net</string>
+    <string name="check_updates">更新を確認</string>
+    <string name="update_available">新バージョン %1$s があります</string>
+    <string name="update_latest">最新版です</string>
+    <string name="update_none">リリースはまだ公開されていません</string>
+    <string name="update_failed">確認に失敗しました。後でもう一度お試しください</string>
+    <string name="github_repository">オープンソース GitHub</string>
+    <string name="btn_close">閉じる</string>
+    <string name="link_web_app">Web版レコーダー: flameproject.app/recorder</string>
+    <string name="link_short_url">短縮リンク: flpr.dev/rec</string>
+    <string name="about_privacy_statement">このアプリは完全なオープンソースです。録音は端末上のみに保存され、音声がAIプロバイダーに送信されるのは、ご自身のAPIキーで明示的に分析を依頼した場合のみです。自動アップロードやテレメトリ収集は行いません。</string>
+    <string name="about_datasource_statement">AI分析はBYOK方式です。APIキーをご自身でご用意ください。公式のホスト型AIサービスは含まれていません。</string>
+    <string name="error_recording_failed">録音に失敗しました。マイクとストレージ容量を確認して、もう一度お試しください。</string>
+    <string name="moved_to_unfiled_message">フォルダから移動しました</string>
+    <string name="order_updated_message">並び順を更新しました</string>
+</resources>

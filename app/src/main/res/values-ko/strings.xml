@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">레코더</string>
+
+    <string name="nav_record">녹음</string>
+    <string name="nav_library">라이브러리</string>
+    <string name="nav_settings">설정</string>
+
+    <string name="status_ready">준비 완료</string>
+    <string name="status_recording">녹음 중</string>
+    <string name="status_paused">일시 정지됨</string>
+    <string name="status_processing">저장 중</string>
+
+    <string name="hint_ready_waveform">마이크를 탭해 녹음을 시작하고 실시간 파형을 확인하세요</string>
+    <string name="processing_message">Music/FlameRecorder에 인코딩하여 저장 중…</string>
+
+    <string name="action_record">녹음 시작</string>
+    <string name="action_pause">일시 정지</string>
+    <string name="action_resume">계속</string>
+    <string name="action_stop">중지하고 저장</string>
+    <string name="action_play">재생</string>
+    <string name="action_cancel">취소</string>
+    <string name="action_delete">삭제</string>
+    <string name="action_restore">복원</string>
+    <string name="action_delete_permanently">영구 삭제</string>
+    <string name="action_empty_bin">휴지통 비우기</string>
+    <string name="action_rename">이름 바꾸기</string>
+    <string name="action_share">공유</string>
+    <string name="action_details">세부 정보</string>
+    <string name="action_copy">복사</string>
+    <string name="action_got_it">확인</string>
+    <string name="action_test_connection">연결 테스트</string>
+    <string name="action_testing">테스트 중…</string>
+    <string name="action_open_settings">설정 열기</string>
+
+    <string name="field_input_source">입력 소스</string>
+    <string name="field_format">형식</string>
+    <string name="field_quality">품질</string>
+    <string name="field_name">이름</string>
+    <string name="field_api_key">API 키</string>
+    <string name="field_base_url">Base URL</string>
+    <string name="field_model">모델</string>
+
+    <string name="source_default">기본 마이크</string>
+    <string name="source_mic">마이크</string>
+    <string name="source_voice_recognition">음성 인식</string>
+    <string name="source_camcorder">캠코더</string>
+    <string name="source_unprocessed">무처리</string>
+
+    <string name="quality_ultra_low">초저</string>
+    <string name="quality_low">저</string>
+    <string name="quality_medium">중</string>
+    <string name="quality_high">고</string>
+    <string name="quality_ultra_high">초고</string>
+
+    <string name="permission_title">마이크 권한이 필요합니다</string>
+    <string name="permission_body">녹음에는 마이크 권한이 필요합니다. 오디오는 이 기기의 Music/FlameRecorder 폴더에만 저장됩니다.</string>
+    <string name="permission_button">마이크 액세스 허용</string>
+    <string name="permission_denied">마이크 권한이 거부되어 녹음을 시작할 수 없습니다. 시스템 설정에서 허용하세요.</string>
+    <string name="permission_notification_body">알림 권한을 허용하면 저장 중에도 녹음 상태를 확인할 수 있습니다. 권한은 나중에 시스템 설정에서 변경할 수 있습니다.</string>
+
+    <string name="error_recording_start">녹음을 시작하지 못했습니다: %1$s</string>
+    <string name="error_recording_file">녹음 파일이 비어 있어 아무것도 저장되지 않았습니다.</string>
+    <string name="error_recording_generic">녹음 실패: %1$s</string>
+    <string name="renamed_message">이름을 변경했습니다</string>
+    <string name="deleted_message">휴지통으로 이동했습니다</string>
+    <string name="restored_message">복원했습니다</string>
+    <string name="permanent_deleted_message">영구 삭제했습니다</string>
+
+    <string name="library_saved_tab">저장됨 (%1$d)</string>
+    <string name="library_bin_tab">휴지통 (%1$d)</string>
+    <string name="library_empty_saved_title">녹음이 아직 없습니다</string>
+    <string name="library_empty_saved_body">녹음 탭에서 마이크를 눌러 첫 테이크를 녹음하세요.</string>
+    <string name="library_empty_bin_title">휴지통이 비어 있습니다</string>
+    <string name="library_empty_bin_body">삭제한 녹음은 30일 동안 여기에 보관된 뒤 완전히 삭제됩니다.</string>
+    <string name="recordings_count">녹음 %1$d개</string>
+    <string name="bin_count">삭제된 녹음 %1$d개</string>
+    <string name="days_remaining">복원 가능 기간 %1$d일 남음</string>
+    <string name="deleted_on">삭제일: %1$s</string>
+    <string name="format_chip_mp3_fallback">MP3 요청, M4A로 저장됨</string>
+
+    <string name="dialog_delete_title">“%1$s”을(를) 삭제할까요?</string>
+    <string name="dialog_delete_body">녹음은 휴지통으로 이동해 30일 동안 보관되며, 그 기간에는 복원할 수 있습니다.</string>
+    <string name="dialog_delete_permanent_title">“%1$s”을(를) 영구 삭제할까요?</string>
+    <string name="dialog_delete_permanent_body">이 작업은 되돌릴 수 없습니다. 파일이 Music/FlameRecorder에서 삭제됩니다.</string>
+    <string name="dialog_empty_bin_title">휴지통을 비울까요?</string>
+    <string name="dialog_empty_bin_body">휴지통의 모든 녹음이 영구 삭제됩니다. 이 작업은 되돌릴 수 없습니다.</string>
+    <string name="dialog_rename_title">녹음 이름 바꾸기</string>
+    <string name="dialog_ai_confirm_title">분석을 위해 오디오를 전송할까요?</string>
+    <string name="dialog_ai_confirm_body">전사 및 요약을 위해 오디오가 선택한 제공업체(%1$s · %2$s)로 한 번 전송됩니다. 제공업체는 자체 정책에 따라 오디오를 처리할 수 있습니다. 결과는 이 기기에만 저장됩니다.</string>
+
+    <string name="label_duration">길이</string>
+    <string name="label_size">크기</string>
+    <string name="label_created">생성일</string>
+    <string name="label_quality">품질</string>
+    <string name="label_format">형식</string>
+    <string name="label_provider">제공업체</string>
+    <string name="label_model">모델</string>
+    <string name="label_analyzed_at">분석일</string>
+    <string name="label_deleted_at">삭제일</string>
+
+    <string name="ai_title">AI 분석</string>
+    <string name="ai_analyze">AI 분석</string>
+    <string name="ai_reanalyze">다시 분석</string>
+    <string name="ai_analyzing">분석 중입니다. 오디오는 한 번만 전송됩니다…</string>
+    <string name="ai_summary">요약</string>
+    <string name="ai_transcript">전사문</string>
+    <string name="ai_not_analyzed">아직 분석되지 않았습니다. 아래 버튼을 누르면 설정에 구성된 제공업체로 오디오가 전송됩니다.</string>
+    <string name="ai_missing_key">설정 탭에서 현재 제공업체의 API 키를 먼저 추가하세요.</string>
+    <string name="ai_too_large">파일이 너무 커서 한 번의 인라인 요청으로 전송할 수 없습니다. 긴 녹음은 더 낮은 품질로 다시 녹음한 뒤 분석하세요.</string>
+    <string name="ai_failed">분석 실패: %1$s</string>
+    <string name="ai_copied">복사했습니다</string>
+    <string name="ai_meta">%1$s · %2$s · %3$s</string>
+    <string name="share_title">녹음 공유</string>
+
+    <string name="settings_appearance">모양</string>
+    <string name="settings_theme_mode">다크 테마</string>
+    <string name="theme_system">자동</string>
+    <string name="theme_light">밝은 테마</string>
+    <string name="theme_dark">어두운 테마</string>
+    <string name="settings_pure_black">완전 블랙 (AMOLED Black)</string>
+    <string name="settings_pure_black_hint">다크 테마에서 순수 검정 표면 사용</string>
+    <string name="settings_palette_seed">팔레트 시드</string>
+    <string name="seed_dynamic">동적 색상</string>
+    <string name="seed_lavender">라벤더</string>
+    <string name="seed_mint">민트</string>
+    <string name="seed_matcha">말차</string>
+    <string name="seed_marigold">메리골드</string>
+    <string name="seed_rose">로즈</string>
+    <string name="seed_ocean">오션</string>
+    <string name="seed_custom">사용자 지정</string>
+    <string name="settings_palette_style">팔레트 스타일</string>
+    <string name="style_tonal_spot">부드럽게</string>
+    <string name="style_fidelity">충실하게</string>
+    <string name="style_expressive">표현력 있게</string>
+    <string name="style_vibrant">선명하게</string>
+    <string name="settings_custom_hex">사용자 지정 색상(16진수)</string>
+    <string name="settings_language">언어</string>
+    <string name="language_system">시스템 설정 따름</string>
+    <string name="language_zh_hans">简体中文</string>
+    <string name="language_en">English</string>
+    <string name="language_zh_hant">繁體中文</string>
+    <string name="language_ja">日本語</string>
+    <string name="language_ko">한국어</string>
+    <string name="language_ru">Русский</string>
+    <string name="language_es">Español</string>
+
+    <string name="settings_recording_defaults">녹음 기본값</string>
+    <string name="settings_ai_title">AI 제공업체(BYOK)</string>
+    <string name="settings_ai_hint">키는 이 기기에만 저장됩니다. 오디오는 분석을 요청할 때만 선택한 엔드포인트로 전송되며, 중간 릴레이 서비스는 없습니다.</string>
+    <string name="settings_ai_provider">제공업체</string>
+    <string name="settings_custom_endpoint_hint">사용자 지정 엔드포인트는 input_audio를 지원하는 OpenAI 호환 Chat Completions 인터페이스가 필요합니다.</string>
+    <string name="test_success">연결됨 · %1$d ms</string>
+    <string name="test_failed">연결 실패: %1$s</string>
+    <string name="show_password">키 표시</string>
+    <string name="hide_password">키 숨기기</string>
+
+    <string name="settings_storage">저장소</string>
+    <string name="storage_path_label">저장 위치</string>
+    <string name="storage_path_value">Music/FlameRecorder</string>
+    <string name="storage_stats">녹음 %1$d개 · %2$s · 휴지통 %3$d개</string>
+
+    <string name="settings_about">정보</string>
+
+    <string name="notification_channel_name">녹음 상태</string>
+    <string name="notification_title_recording">녹음 중</string>
+    <string name="notification_title_paused">녹음이 일시 정지됨</string>
+    <string name="notification_title_processing">녹음 저장 중</string>
+    <string name="ai_badge">AI</string>
+    <string name="provider_google">Google Gemini</string>
+    <string name="provider_openai">OpenAI</string>
+    <string name="provider_qwen">Qwen</string>
+    <string name="provider_openrouter">OpenRouter</string>
+    <string name="provider_custom">사용자 지정</string>
+    <string name="error_missing_api_key">API 키가 없습니다</string>
+    <string name="error_connection_failed">연결 실패</string>
+    <string name="error_unparseable_output">모델 출력을 해석할 수 없습니다</string>
+    <string name="error_analysis_failed">분석 실패</string>
+    <string name="folder_all">모두</string>
+    <string name="folder_unfiled">미분류</string>
+    <string name="folder_create">새 폴더</string>
+    <string name="folder_manage">폴더 관리</string>
+    <string name="folder_delete">폴더 삭제</string>
+    <string name="folder_delete_title">폴더 “%1$s”을(를) 삭제할까요?</string>
+    <string name="folder_delete_body">내부 녹음은 모두 미분류로 이동하고 폴더는 삭제됩니다.</string>
+    <string name="folder_move_to">폴더로 이동</string>
+    <string name="folder_moved_message">폴더로 이동했습니다</string>
+    <string name="folder_invalid_name">폴더 이름이 올바르지 않습니다</string>
+    <string name="folder_exists">이미 폴더가 존재합니다</string>
+    <string name="folder_reserved">이 이름은 예약되어 있습니다</string>
+    <string name="batch_manage">일괄 관리</string>
+    <string name="batch_selected_count">%1$d개 선택됨</string>
+    <string name="batch_exit">완료</string>
+    <string name="library_drag_hint">녹음을 길게 눌러 폴더로 드래그하세요</string>
+    <string name="label_folder">폴더</string>
+    <string name="folder_deleted_message">폴더를 삭제했습니다</string>
+    <string name="storage_choose_folder">폴더 선택</string>
+    <string name="storage_reset_default">기본값으로 복원</string>
+    <string name="storage_custom_hint">선택한 폴더의 녹음만 표시됩니다. Music/FlameRecorder에 저장된 녹음은 그대로 유지됩니다.</string>
+    <string name="dialog_custom_color">사용자 지정 색상</string>
+    <string name="btn_confirm">확인</string>
+    <string name="settings_dark_mode">색상 모드</string>
+    <string name="settings_palette">팔레트</string>
+    <string name="sort_folders">폴더 정렬</string>
+    <string name="folder_renamed_message">폴더 이름을 변경했습니다</string>
+    <string name="ai_analysis_done_message">AI 분석이 완료되었습니다</string>
+    <string name="ai_analysis_failed_message">AI 분석에 실패했습니다</string>
+    <string name="link_main_site">메인 사이트: flameproject.net</string>
+    <string name="check_updates">업데이트 확인</string>
+    <string name="update_available">새 버전 %1$s 사용 가능</string>
+    <string name="update_latest">최신 버전입니다</string>
+    <string name="update_none">아직 릴리스가 없습니다</string>
+    <string name="update_failed">확인에 실패했습니다. 나중에 다시 시도해 주세요</string>
+    <string name="github_repository">오픈소스 저장소</string>
+    <string name="btn_close">닫기</string>
+    <string name="link_web_app">웹 레코더: flameproject.app/recorder</string>
+    <string name="link_short_url">단축 링크: flpr.dev/rec</string>
+    <string name="about_privacy_statement">이 앱은 완전한 오픈 소스입니다. 녹음은 기기에만 저장되며, 오디오가 AI 제공업체로 전송되는 경우는 본인의 API 키로 명시적으로 분석을 요청할 때뿐입니다. 자동 업로드나 텔레메트리 수집은 하지 않습니다.</string>
+    <string name="about_datasource_statement">AI 분석은 BYOK 방식입니다. API 키를 직접 입력해야 하며, 공식 호스팅 AI 서비스는 포함되어 있지 않습니다.</string>
+    <string name="error_recording_failed">녹음에 실패했습니다. 마이크와 저장 공간을 확인한 후 다시 시도해 주세요.</string>
+    <string name="moved_to_unfiled_message">폴더에서 이동했습니다</string>
+    <string name="order_updated_message">정렬이 업데이트되었습니다</string>
+</resources>
