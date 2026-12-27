@@ -56,7 +56,7 @@
 
 [<img src="./assets/badges/get-it-on-github.svg" alt="Get it on GitHub Release" width="200">](https://github.com/FlameSoftwareProject/Flame-Recorder-App/releases)
 
-최신 릴리스의 유니버설 APK를 설치하세요.
+기기 아키텍처와 일치하는 APK를 설치하세요(대부분의 스마트폰은 arm64-v8a). 각 릴리스마다 arm64-v8a, armeabi-v7a, x86, x86_64 빌드를 제공합니다.
 
 먼저 브라우저에서 사용해 보고 싶다면 공식 **[웹 버전](https://flameproject.app/recorder)**이 설치 없이 제공됩니다 — 단축 링크: **[flpr.dev/rec](https://flpr.dev/rec)**.
 
@@ -70,7 +70,7 @@ cd Flame-Recorder-App
 ./gradlew :app:assembleDebug :app:testDebugUnitTest
 ```
 
-릴리스 빌드는 기본적으로 서명되지 않습니다. 서명이 필요하면 직접 서명 설정을 구성하세요.
+서명된 릴리스 빌드를 만들려면 `keystore.properties.example`을 `keystore.properties`로 복사하고 본인의 키스토어를 지정하세요(둘 다 gitignore 대상입니다. 커밋하지 마세요). 지정하지 않으면 릴리스 빌드는 서명되지 않습니다.
 
 **최소 지원 버전:** Android 12L(API 32)
 

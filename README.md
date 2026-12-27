@@ -56,7 +56,7 @@
 
 [<img src="./assets/badges/get-it-on-github.svg" alt="Get it on GitHub Release" width="200">](https://github.com/FlameSoftwareProject/Flame-Recorder-App/releases)
 
-Install the universal APK from the latest release.
+Install the APK that matches your device architecture (arm64-v8a for most phones). Every release publishes arm64-v8a, armeabi-v7a, x86 and x86_64 builds.
 
 Prefer to try recording in the browser first? The official **[web version](https://flameproject.app/recorder)** is a zero-install companion — short link: **[flpr.dev/rec](https://flpr.dev/rec)**.
 
@@ -70,7 +70,7 @@ cd Flame-Recorder-App
 ./gradlew :app:assembleDebug :app:testDebugUnitTest
 ```
 
-Release builds are unsigned unless you configure your own signing.
+For a signed release build, copy `keystore.properties.example` to `keystore.properties` and point it at your own keystore (both are gitignored — never commit them). Without it, release builds are simply unsigned.
 
 **Minimum supported version:** Android 12L (API 32)
 

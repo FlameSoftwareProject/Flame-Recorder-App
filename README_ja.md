@@ -56,7 +56,7 @@
 
 [<img src="./assets/badges/get-it-on-github.svg" alt="Get it on GitHub Release" width="200">](https://github.com/FlameSoftwareProject/Flame-Recorder-App/releases)
 
-最新リリースのユニバーサルAPKをインストールしてください。
+デバイスのアーキテクチャに合ったAPKをインストールしてください（ほとんどのスマートフォンはarm64-v8a）。各リリースではarm64-v8a、armeabi-v7a、x86、x86_64ビルドを提供します。
 
 ブラウザで先に試したいですか？公式**[Web版](https://flameproject.app/recorder)**はインストール不要で使えます — 短縮リンク：**[flpr.dev/rec](https://flpr.dev/rec)**。
 
@@ -70,7 +70,7 @@ cd Flame-Recorder-App
 ./gradlew :app:assembleDebug :app:testDebugUnitTest
 ```
 
-リリースビルドはデフォルトでは署名されません。署名する場合はご自身で署名設定を行ってください。
+署名付きリリースビルドを行うには、`keystore.properties.example`を`keystore.properties`にコピーし、ご自身のキーストアを指定してください（どちらもgitignore対象です。コミットしないでください）。指定しない場合、リリースビルドは署名されません。
 
 **最低サポートバージョン：** Android 12L（API 32）
 

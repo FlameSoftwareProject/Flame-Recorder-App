@@ -56,7 +56,7 @@
 
 [<img src="./assets/badges/get-it-on-github.svg" alt="Get it on GitHub Release" width="200">](https://github.com/FlameSoftwareProject/Flame-Recorder-App/releases)
 
-安装最新发布的通用 APK。
+安装与设备架构匹配的 APK（大多数手机选 arm64-v8a）；每个版本都提供 arm64-v8a、armeabi-v7a、x86、x86_64 四个架构。
 
 想先在浏览器里体验？官方 **[网页版](https://flameproject.app/recorder)** 免安装即可使用 — 短链接：**[flpr.dev/rec](https://flpr.dev/rec)**。
 
@@ -70,7 +70,7 @@ cd Flame-Recorder-App
 ./gradlew :app:assembleDebug :app:testDebugUnitTest
 ```
 
-正式构建默认不签名；如需签名请自行配置签名设置。
+正式签名构建：把 `keystore.properties.example` 复制为 `keystore.properties` 并填入你自己的签名文件路径（两者均已 gitignore，切勿提交）。不填写时 release 包不签名。
 
 **最低支持版本：** Android 12L（API 32）
 

@@ -56,7 +56,7 @@
 
 [<img src="./assets/badges/get-it-on-github.svg" alt="Get it on GitHub Release" width="200">](https://github.com/FlameSoftwareProject/Flame-Recorder-App/releases)
 
-Установите универсальный APK из последнего релиза.
+Установите APK, соответствующий архитектуре вашего устройства (arm64-v8a для большинства телефонов). Каждый релиз публикует сборки arm64-v8a, armeabi-v7a, x86 и x86_64.
 
 Хотите сначала попробовать запись в браузере? Официальная **[веб-версия](https://flameproject.app/recorder)** не требует установки — короткая ссылка: **[flpr.dev/rec](https://flpr.dev/rec)**.
 
@@ -70,7 +70,7 @@ cd Flame-Recorder-App
 ./gradlew :app:assembleDebug :app:testDebugUnitTest
 ```
 
-Релизные сборки не подписываются, пока вы не настроите собственную подпись.
+Для подписанной релизной сборки скопируйте `keystore.properties.example` в `keystore.properties` и укажите свой ключ (оба файла в .gitignore — не коммитьте их). Без этого релизные сборки остаются неподписанными.
 
 **Минимальная поддерживаемая версия:** Android 12L (API 32)
 
