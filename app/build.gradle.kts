@@ -46,9 +46,8 @@ android {
 
     buildTypes {
         release {
-            optimization {
-                enable = false
-            }
+            isMinifyEnabled = true
+            isShrinkResources = true
             if (keystorePropertiesFile.exists()) signingConfig = signingConfigs.getByName("flamerecorder")
         }
     }
